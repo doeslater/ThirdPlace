@@ -4,11 +4,13 @@ Real places as small 3D pages you can explore in a browser.
 
 ## Lotus Pond, Kaohsiung
 
-[![The Dragon and Tiger Pagodas at Lotus Pond](lotus-pond-3d/screenshot.png)](lotus-pond-3d/index.html)
+[![The Dragon and Tiger Pagodas at Lotus Pond](lotus-pond-3d/screenshot.png)](https://doeslater.github.io/ThirdPlace/lotus-pond-3d/)
+
+**[Open Lotus Pond in 3D](https://doeslater.github.io/ThirdPlace/lotus-pond-3d/)**
 
 Walk round the lake, ride the bicycle loop, go inside the pagodas, and open Wikipedia articles from signs beside the path. In English, 繁體中文 and 简体中文.
 
-To see it, download this repository and open `lotus-pond-3d/index.html` in a browser. It needs an internet connection to load three.js and the font.
+You can also download this repository and open `lotus-pond-3d/index.html`. It still needs an internet connection, to load three.js and the font.
 
 AI made this model and took artistic liberties. Don't rely on it as an accurate record of the real place.
 
