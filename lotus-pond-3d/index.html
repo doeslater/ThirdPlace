@@ -19,7 +19,7 @@ body {
   overflow: hidden;
   overscroll-behavior: none;
   color-scheme: light;
-  background: #f3c98b;
+  background: #b5dff2;
   color: #3a1410;
   font:
     500 17px/1.4 "Alegreya Sans",
@@ -123,7 +123,7 @@ body > header {
   left: 0;
   max-width: 430px;
   padding: 18px 20px 12px;
-  background: #f6d9a8e6;
+  background: #cfeaf6e6;
   border-radius: 0 0 8px 0;
   pointer-events: none;
 }
@@ -819,8 +819,10 @@ renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 document.body.prepend(renderer.domElement);
 const scene = new THREE.Scene();
-scene.background = new THREE.Color('#f6d9a8');
-scene.fog = new THREE.Fog('#f6d9a8', 700, 3200);
+const SKY = '#b5dff2';
+scene.background = new THREE.Color(SKY);
+// The haze far away ends in the colour of the sky.
+scene.fog = new THREE.Fog(SKY, 700, 3200);
 const camera = new THREE.PerspectiveCamera(48, 1, 1.5, 4000);
 scene.add(new THREE.HemisphereLight('#fff4dc', '#8f9468', 0.95));
 const sun = new THREE.DirectionalLight('#ffe2b0', 1.25);
